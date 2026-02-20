@@ -5,10 +5,13 @@ node_modules/
 dist/
 build/
 
-# Environment variables (if you add them later)
+# Environment variables
 .env
 .env.local
 .env.production
+
+# Generated config (built from env vars — never commit)
+config.js
 
 # IDE
 .vscode/

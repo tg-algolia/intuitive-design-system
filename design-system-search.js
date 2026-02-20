@@ -1,10 +1,12 @@
 // ========================================
 // CONFIGURATION
+// Credentials are injected via config.js (generated from environment variables).
+// See scripts/generate-config.js and .env.example.
 // ========================================
-const APP_ID = 'T3J6BKODKM';
-const SEARCH_API_KEY = '85be8167f9237efc6997e81f8af59f73';
+const APP_ID = window.ALGOLIA_CONFIG.appId;
+const SEARCH_API_KEY = window.ALGOLIA_CONFIG.searchApiKey;
 const INDEX_NAME = 'demo_intuitive';
-const ASKAI_ASSISTANT_ID = 'kmmkcXtF5jcy'; // Replace with your AskAI Assistant ID
+const ASKAI_ASSISTANT_ID = window.ALGOLIA_CONFIG.askAIAssistantId;
 
 const searchClient = algoliasearch(APP_ID, SEARCH_API_KEY);
 const index = searchClient.initIndex(INDEX_NAME);

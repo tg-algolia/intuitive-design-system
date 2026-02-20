@@ -1,7 +1,7 @@
 # Netlify configuration file
 
 [build]
-  # Since this is a static site with no build process, we don't need a build command
+  command = "node scripts/generate-config.js"
   publish = "."
 
 # Set custom headers for security and caching
