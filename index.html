@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Intuitive Design System Search with AI</title>
+
+  <!-- Algolia Autocomplete CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@algolia/autocomplete-theme-classic@1.17.4/dist/theme.min.css" />
+
+  <!-- Algolia InstantSearch CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/instantsearch.css@8/themes/satellite-min.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="design-system-search.css" />
+</head>
+<body>
+  <div class="header">
+    <div class="container">
+      <h1>Intuitive Design System</h1>
+      <p>Search with AI-powered answers and intelligent suggestions</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <!-- AI-Powered Autocomplete Search -->
+    <div class="autocomplete-wrapper">
+      <div id="autocomplete"></div>
+      <div class="search-hint">
+        💡 Try asking: "What are the button types?" or "How do I use accessibility?"
+      </div>
+    </div>
+
+    <div class="search-container">
+      <!-- Filters Panel -->
+      <aside class="filters-panel">
+        <div id="clear-refinements"></div>
+
+        <h3>Topic</h3>
+        <div id="topic-filter"></div>
+
+        <h3>Section</h3>
+        <div id="section-filter"></div>
+
+        <h3>Platform</h3>
+        <div id="subsection-filter"></div>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <div id="stats"></div>
+        <div id="hits"></div>
+        <div id="pagination"></div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Algolia Libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/algoliasearch@4/dist/algoliasearch-lite.umd.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/instantsearch.js@4"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@algolia/autocomplete-js@1.17.4"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@algolia/autocomplete-plugin-query-suggestions@1.17.4"></script>
+
+  <!-- Custom JavaScript -->
+  <script src="design-system-search.js"></script>
+</body>
+</html>
