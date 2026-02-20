@@ -24,6 +24,5 @@ Thumbs.db
 *.log
 npm-debug.log*
 
-# Optional: Keep these as reference
-# combined-design-system-docsearch.json
-# transform-to-docsearch.js
+# Data files (content lives in Algolia)
+*.json
